@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- [IS-4677](https://honeycomb.jira.com/browse/IS-4677) CodeQL code scanning now runs through GitHub's org-managed default setup instead of `.github/workflows/codeql.yml`, which is deleted.
+
 ## [[v1.3.3](https://github.com/C2FO/releasegen/releases/tag/v1.3.3)] - 2026-11-21
 ### Fixed
 - Repositories that declare `extensions.relativeworktrees` (written by git for
