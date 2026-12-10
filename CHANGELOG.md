@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [[v1.3.5](https://github.com/C2FO/releasegen/releases/tag/v1.3.5)] - 2026-12-10
 ### Fixed
 - Added explicit least-privilege `GITHUB_TOKEN` `permissions` blocks to `.github/workflows/ci.yml` and `.github/workflows/go-test-coverage.yml` to resolve CodeQL `actions/missing-workflow-permissions` alerts ([#18](https://github.com/C2FO/releasegen/issues/18)).
 
